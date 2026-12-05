@@ -1,0 +1,6 @@
+{
+  "name": "بوصلة — منصة المطابقة الذكية للخدمات والمهارات",
+  "description": "منصة ذكية باللغة العربية تربط طالبي الخدمات بمقدمي المهارات وفق المهارة والخبرة والموقع ووقت التوفر.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
